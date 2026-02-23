@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YVNS | Field Intel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="glass-container">
+        <header>
+            <img src="logo.png" alt="YVNS" class="yvns-logo">
+            <div class="yvns-slogan">FIELD INTEL // APP PROTOTYPE</div>
+            <p class="intel-brief">Building a better tool requires knowing what is broken. Tell us exactly what you hate about your current tracking app.</p>
+        </header>
+
+        <form action="https://formspree.io/f/mojnpvyb" method="POST" class="glass-panel">
+            
+            <input type="hidden" name="_next" value="https://yvnsathletics.com">
+            
+            <div class="input-group">
+                <label>1. What app are you currently using to track lifts/food?</label>
+                <input type="text" name="Current_App" placeholder="e.g., MyFitnessPal, Strong, Notes App" required>
+            </div>
+
+            <div class="input-group">
+                <label>2. What is the single most annoying thing about it?</label>
+                <textarea name="Biggest_Annoyance" rows="3" placeholder="Too many taps? Cluttered? Ads?" required></textarea>
+            </div>
+
+            <div class="input-group">
+                <label>3. If you could permanently delete ONE feature from it, what would it be?</label>
+                <input type="text" name="Feature_To_Delete" placeholder="Drop the dead weight...">
+            </div>
+
+            <div class="input-group">
+                <label>4. Does your current app's visual design actually motivate you?</label>
+                <select name="Visual_Design_Opinion">
+                    <option value="" disabled selected>Select an option...</option>
+                    <option value="Yes, I like how it looks">Yes, I like how it looks.</option>
+                    <option value="No, it looks like medical software">No, it looks like medical software.</option>
+                    <option value="I don't care, I just want it to work">I don't care, I just want it to work.</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>5. If an app gave you exclusive access to limited gymwear drops just for hitting your workout goals, would you use it?</label>
+                <select name="Apparel_Incentive" required>
+                    <option value="" disabled selected>Select an option...</option>
+                    <option value="100% Yes">100% Yes.</option>
+                    <option value="Maybe">Maybe.</option>
+                    <option value="Probably Not">Probably Not.</option>
+                </select>
+            </div>
+
+            <button type="submit" class="action-btn">SUBMIT INTEL</button>
+        </form>
+
+        <div class="social-footer">
+            <p>JOIN THE MOVEMENT</p>
+            <div class="social-links">
+                <a href="https://yvnsathletics.com" target="_blank"><i class="fas fa-link"></i> WAITLIST</a>
+                <a href="https://instagram.com/yvnsathletics" target="_blank"><i class="fab fa-instagram"></i> INSTAGRAM</a>
+                <a href="https://tiktok.com/@yvnsathletics" target="_blank"><i class="fab fa-tiktok"></i> TIKTOK</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
